@@ -1,0 +1,16 @@
+{
+  "name": "rangpur-report-center",
+  "productName": "Rangpur Report Center",
+  "version": "1.0.0",
+  "description": "Rangpur Report Center",
+  "author": "Rangpur Team",
+  "main": "main.js",
+  "scripts": { "start": "electron .", "dist": "electron-builder --win --publish never" },
+  "devDependencies": { "electron": "39.2.7", "electron-builder": "26.0.12" },
+  "build": {
+    "appId": "com.rangpur.reportcenter",
+    "files": ["main.js", "index.html", "icon.ico"],
+    "win": { "target": "nsis", "icon": "icon.ico" },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true, "createDesktopShortcut": true, "artifactName": "Rangpur-Report-Center-Setup-${version}.${ext}" }
+  }
+}
